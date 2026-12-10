@@ -24220,7 +24220,8 @@
         "sshHostDisconnected": "このページは SSH ホスト経由で接続されなくなりました。再接続してもう一度お試しください。",
         "pageChanged": "インポート中にこのページが閉じられたか、プロファイルが変更されました。もう一度お試しください。",
         "noCookiesForSites": "{{sites}} の Cookie が見つかりません。",
-        "serverCantImportSites": "選択したサイトをインポートするには、このサーバーの Orca を更新してください。"
+        "serverCantImportSites": "選択したサイトをインポートするには、このサーバーの Orca を更新してください。",
+        "noRefreshSource": "このプロファイルには更新できるブラウザーのインポートがありません。"
       },
       "notice": {
         "failed": "Cookie をインポートできませんでした: {{reason}}",
